@@ -2,29 +2,32 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  background-color: #2b2b4a;
 }
 #displayJoke {
   margin-top: 40px;
   font-size: 24px;
+  color: white;
 }
 #title {
   margin-top: 10%;
   font-weight: bold;
   font-size: 40px;
+  color: white;
 }
 #generatorBtn {
   font-size: 20px;
   border-radius: 8px;
   cursor: pointer;
+  background-color: aqua;
 }
 #categorySelect {
-  /* margin-bottom: 20px; */
-  position: relative;
-  right: 20%;
-  bottom: 100%;
+  background-color: brown;
   font-size: 12px;
-  /* display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: left; */
+}
+#box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
